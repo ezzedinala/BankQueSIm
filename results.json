@@ -1,0 +1,5 @@
+[
+  {"tellers": 2, "served": 156, "waiting": 1, "avgWait": 2.06},
+  {"tellers": 3, "served": 165, "waiting": 0, "avgWait": 0.13},
+  {"tellers": 4, "served": 156, "waiting": 0, "avgWait": 0.00}
+]
